@@ -1,0 +1,1 @@
+write your mongoDB connection string at config/dev.js then go to root directly and enter command: npm run dev
